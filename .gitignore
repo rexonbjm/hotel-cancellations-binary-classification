@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Data files
+*.csv
+*.tsv
+*.xlsx
+data/
+
+# ML models
+*.h5
+*.keras
+*.pkl
+*.joblib
+saved_models/
+
+# Checkpoints & logs
+logs/
+runs/
+*.log
+
+# Cache
+*.cache/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
