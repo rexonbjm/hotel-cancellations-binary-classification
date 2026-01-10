@@ -7,7 +7,7 @@ from sklearn.compose import make_column_transformer
 import joblib
 
 #loading the csv
-hotelcsv_location = "C:\\Users\\rex\\Documents\\ml_projects\\classification_hotelcancle\\data\\hotel.csv"
+hotelcsv_location = "/Users/rekson/Documents/ml-projects/hotel-cancellations-binary-classification/data/hotel.csv"
 hotel_data = pd.read_csv(hotelcsv_location)
 
 # Preprocessing
@@ -23,4 +23,4 @@ preprocessor = make_column_transformer(
     (make_pipeline(SimpleImputer(strategy='median'), StandardScaler()), numerical_features),
     (make_pipeline(SimpleImputer(strategy='most_frequent'), OneHotEncoder(handle_unknown='ignore')), categorical_features)
 )
-joblib.dump(preprocessor, "saved_models/preprocessor..pkl")
+joblib.dump(preprocessor, "saved_models/preprocessor.pkl")

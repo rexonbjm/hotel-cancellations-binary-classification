@@ -11,11 +11,11 @@ from sklearn.compose import make_column_transformer
 import joblib 
 
 #loading the csv
-hotelcsv_location = "C:\\Users\\rex\\Documents\\ml_projects\\classification_hotelcancle\\data\\hotel.csv"
+hotelcsv_location = "/Users/rekson/Documents/ml-projects/hotel-cancellations-binary-classification/data/hotel.csv"
 hotel_data = pd.read_csv(hotelcsv_location)
 
 #importing the preprocessed files
-preprocessor = joblib.load("saved_models/preprocessor..pkl")
+preprocessor = joblib.load("saved_models/preprocessor.pkl")
 
 #preprocessing
 X = hotel_data.drop('is_canceled', axis=1)
