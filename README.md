@@ -27,7 +27,7 @@ This project implements a binary classification model to predict hotel booking c
 
 ## Dataset
 
-The dataset contains hotel booking information with the following features:
+The dataset is sourced from [Kaggle](https://www.kaggle.com/datasets/mojtaba142/hotel-booking) and contains hotel booking information with the following features:
 
 ### Numerical Features (16)
 - lead_time, arrival_date_week_number, arrival_date_day_of_month
